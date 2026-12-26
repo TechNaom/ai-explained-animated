@@ -1,3 +1,8 @@
+<a href="https://github.com/TechNaom"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/brand/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/brand/logo-light.svg" alt="TechNaom AI R&amp;D Lab" height="44">
+</picture></a>
+
 # AI Explained, Animated
 
 Short animated explainers for AI engineering concepts. Each one runs in the browser, needs no install, and walks through one idea scene by scene. The same animations become YouTube videos (long form and Shorts).
